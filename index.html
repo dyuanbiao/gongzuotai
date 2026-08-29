@@ -10,10 +10,10 @@
 <title>教师工作台</title>
 <style>
 :root{
-  --grad: linear-gradient(135deg,#6a7bf7 0%,#8b5cf6 100%);
-  --bg:#eef0f7; --card:#ffffff; --txt:#1f2430; --sub:#8a90a3; --line:#eef0f5;
+  --grad: linear-gradient(135deg,#f79ec0 0%,#ef6ea6 100%);
+  --bg:#fdf2f6; --card:#ffffff; --txt:#1f2430; --sub:#8a90a3; --line:#eef0f5;
   --blue:#4f74f5; --green:#10b981; --orange:#f59e0b; --red:#ef4444;
-  --purple:#8b5cf6; --yellow:#e7b208;
+  --purple:#e0559b; --yellow:#e7b208;
   --r:18px;
   --shadow:0 2px 10px rgba(40,50,90,.06);
 }
@@ -32,7 +32,7 @@ input:focus,textarea:focus{background:#eef1fa}
 /* ===== 顶栏 ===== */
 .topbar{position:sticky;top:0;z-index:20;background:var(--grad);color:#fff;
   padding:calc(10px + env(safe-area-inset-top)) 16px 14px;border-radius:0 0 22px 22px;
-  box-shadow:0 4px 16px rgba(110,100,246,.25)}
+  box-shadow:0 4px 16px rgba(239,110,166,.28)}
 .tb1{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .class-chip{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.18);
   color:#fff;font-size:16px;font-weight:700;padding:6px 12px;border-radius:12px}
@@ -48,12 +48,12 @@ main.on{display:block}
 .card h3{font-size:15px;font-weight:800;display:flex;align-items:center;gap:6px;margin-bottom:10px}
 .card h3 .rt{margin-left:auto;font-size:12px;color:var(--sub);font-weight:500;display:flex;gap:8px;align-items:center}
 .btn{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;
-  padding:8px 13px;border-radius:12px;background:#eef2ff;color:var(--blue);white-space:nowrap}
+  padding:8px 13px;border-radius:12px;background:#fde9f2;color:#d6488f;white-space:nowrap}
 .btn:active{transform:scale(.96)}
 .btn.gray{background:#f2f3f8;color:#5b6273}
 .btn.warn{background:#fef2f2;color:var(--red)}
 .btn.grn{background:#ecfdf5;color:#059669}
-.btn.prime{background:var(--grad);color:#fff;box-shadow:0 3px 10px rgba(110,100,246,.35)}
+.btn.prime{background:var(--grad);color:#fff;box-shadow:0 3px 10px rgba(239,110,166,.4)}
 .btn.sm{font-size:12px;padding:6px 10px;border-radius:10px}
 .btn-row{display:flex;flex-wrap:wrap;gap:8px}
 .field-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
@@ -81,7 +81,7 @@ main.on{display:block}
 .tg-y{background:#fef8e7;color:#b45309}.tg-r{background:#fef2f2;color:var(--red)}
 
 /* AI 卡 */
-.ai-card{background:linear-gradient(160deg,#f6f4ff,#fdf4ff);border:1px solid #ece7ff}
+.ai-card{background:linear-gradient(160deg,#fff5f9,#fef1f7);border:1px solid #fbdcea}
 .ai-box{font-size:13.5px;color:#4b4767;background:rgba(255,255,255,.65);border-radius:14px;padding:12px;margin-bottom:10px}
 .ai-box h4{font-size:13.5px;color:var(--purple);margin:10px 0 3px}
 .ai-box h4:first-child{margin-top:0}
@@ -96,7 +96,7 @@ main.on{display:block}
 .date-nav{display:flex;align-items:center;gap:8px}
 .dbtn{width:36px;height:36px;border-radius:11px;background:#f2f3f8;font-size:16px;color:#5b6273;flex:none}
 .date-label{position:relative;flex:1;text-align:center;font-size:16px;font-weight:800}
-.date-label small{font-size:12px;color:var(--purple);background:#f1edff;padding:3px 9px;border-radius:8px;margin-left:6px;font-weight:700}
+.date-label small{font-size:12px;color:var(--purple);background:#fde9f2;padding:3px 9px;border-radius:8px;margin-left:6px;font-weight:700}
 .date-label input[type=date]{position:absolute;inset:0;width:100%;height:100%;opacity:0}
 
 /* 作业内容 */
@@ -131,7 +131,7 @@ main.on{display:block}
 .note-row{display:flex;gap:7px;margin-top:9px}
 .note-row input{flex:1;padding:8.5px 12px;font-size:13px;border-radius:11px;min-width:0}
 .note-row input::placeholder{color:#b6bac8}
-.note-row .qbtn{flex:none;font-size:12px;font-weight:600;color:var(--purple);background:#f1edff;border-radius:11px;padding:0 12px}
+.note-row .qbtn{flex:none;font-size:12px;font-weight:600;color:var(--purple);background:#fde9f2;border-radius:11px;padding:0 12px}
 .legend{font-size:12px;color:var(--sub);margin:2px 0 10px;display:flex;flex-wrap:wrap;gap:4px 12px}
 
 /* 进度条 */
@@ -193,14 +193,35 @@ details.plain summary::-webkit-details-marker{display:none}
 .chip-row .ck.on{background:var(--grad);color:#fff}
 .q-item{display:block;width:100%;text-align:left;font-size:14px;padding:12px 13px;border-radius:13px;background:#f6f7fb;margin-bottom:8px;font-weight:600}
 .cls-item{display:flex;align-items:center;gap:9px;width:100%;text-align:left;font-size:14.5px;font-weight:700;padding:13px;border-radius:14px;background:#f6f7fb;margin-bottom:8px}
-.cls-item.cur{background:#f1edff;color:var(--purple)}
+.cls-item.cur{background:#fde9f2;color:var(--purple)}
 .cls-item .mk{margin-left:auto;font-size:12px;font-weight:600;color:var(--purple)}
 
 /* toast */
 #toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%);background:rgba(30,33,48,.92);color:#fff;
   font-size:13px;padding:9px 18px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .25s;z-index:99;white-space:nowrap}
 #toast.on{opacity:1}
-@media (min-width:600px){body{background:#e6e8f0}#wrap{box-shadow:0 0 40px rgba(50,60,110,.12)}}
+@media (min-width:600px){body{background:#f8e7ef}#wrap{box-shadow:0 0 40px rgba(50,60,110,.12)}}
+.hint2{font-size:12px;color:var(--sub);margin-bottom:8px}
+.tt-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px}
+.tt{border-collapse:separate;border-spacing:4px;min-width:480px;width:100%}
+.tt th{font-size:12px;color:var(--sub);font-weight:700;padding:2px 0}
+.tt .pno{font-size:10.5px;color:var(--sub);text-align:center;margin-bottom:2px}
+.tt input[type=time]{width:62px;padding:6px 2px;font-size:11.5px;text-align:center;border-radius:9px;font-weight:700}
+.tt td.cell{background:#fdf7fa;border-radius:11px;height:54px;min-width:74px;text-align:center;vertical-align:middle;cursor:pointer}
+.tt td.cell .cn{font-size:12.5px;font-weight:800;color:#4a4054}
+.tt td.cell .c2{font-size:10.5px;color:#4a4054;opacity:.7}
+.todo-item{display:flex;align-items:center;gap:9px;padding:10px 2px;border-bottom:1px solid var(--line)}
+.todo-item:last-child{border:none}
+.todo-item .ck2{flex:none;width:22px;height:22px;border-radius:7px;border:2px solid #f0a8c8;display:flex;align-items:center;justify-content:center;font-size:13px;color:#fff;background:#fff}
+.todo-item.dn .ck2{background:var(--grad);border-color:transparent}
+.todo-item .tt2{flex:1;min-width:0;font-size:14px}
+.todo-item.dn .tt2{color:#b8bcc9;text-decoration:line-through}
+.todo-item .meta2{font-size:11px;color:var(--sub)}
+.todo-item .meta2.od{color:var(--red);font-weight:700}
+.todo-item .dl{color:#c9ced9;font-size:15px;padding:2px 4px}
+.up-zone{display:block;width:100%;border:2px dashed #f3b7d2;border-radius:14px;padding:26px 10px;text-align:center;color:#d6488f;font-size:14px;font-weight:700;background:#fef7fa;line-height:1.8}
+.up-zone small{font-weight:500;color:#c98aa8;font-size:12px}
+.pic-card img{width:100%;border-radius:12px;display:block;margin-top:6px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -218,8 +239,56 @@ details.plain summary::-webkit-details-marker{display:none}
     </div>
   </header>
 
+  <!-- ============ 今日待办 ============ -->
+  <main id="page-todo" class="on">
+    <section class="card">
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+        <span style="font-size:15px;font-weight:800">📖 第 <input id="weekNum" type="number" inputmode="numeric" min="1" max="60" style="width:54px;text-align:center;font-weight:800;font-size:15px;padding:6px 4px;border-radius:10px"> 教学周</span>
+        <span class="tag" id="wkHint" style="background:#fde9f2;color:#d6488f"></span>
+      </div>
+      <div style="margin-top:11px;font-size:13.5px;color:#8a6b7b;display:flex;align-items:center;gap:8px">
+        <span id="quoteTxt" style="flex:1"></span>
+        <button class="btn sm gray" id="quoteBtn">换一句</button>
+      </div>
+    </section>
+    <section class="card">
+      <h3>📋 今日待办 <span class="rt"><button class="btn sm gray" id="tdClear">清零已完成</button></span></h3>
+      <div class="chip-row" id="catChips" style="margin-bottom:10px"></div>
+      <input id="tdText" placeholder="输入任务…" style="width:100%;padding:11px 13px;border-radius:13px;margin-bottom:8px">
+      <div style="display:flex;gap:8px">
+        <input id="tdDate" type="date" style="flex:1.2;padding:9px 8px;min-width:0">
+        <input id="tdTime" type="time" style="flex:1;padding:9px 8px;min-width:0">
+        <button class="btn prime" id="tdAdd" style="border-radius:12px">添加</button>
+      </div>
+      <div id="tdList" style="margin-top:12px"></div>
+    </section>
+  </main>
+
+  <!-- ============ 个人课表 ============ -->
+  <main id="page-tt">
+    <section class="card">
+      <h3>📅 个人课表 <span class="rt" id="ttMeta"></span></h3>
+      <div class="btn-row" style="margin-bottom:10px">
+        <button class="btn sm" id="ttAddP">＋ 添加节次</button>
+        <button class="btn sm gray" id="ttDelP">－ 删除节次</button>
+        <button class="btn sm warn" id="ttClear">清空课表</button>
+      </div>
+      <div class="hint2">点击格子编辑课程和班级；点左侧时间可直接修改；课程自动配马卡龙色 🍬</div>
+      <div class="tt-wrap"><table class="tt" id="ttBox"></table></div>
+    </section>
+  </main>
+
+  <!-- ============ 班级课表 ============ -->
+  <main id="page-cpic">
+    <div id="picList"></div>
+    <section class="card">
+      <button class="up-zone" id="picAdd">📷 点击上传课表图片<br><small>支持 JPG、PNG，自动压缩，只保存在你的手机里</small></button>
+    </section>
+    <input type="file" id="picFile" accept="image/*" style="display:none">
+  </main>
+
   <!-- ============ 学生成绩 ============ -->
-  <main id="page-score" class="on">
+  <main id="page-score">
     <section class="card">
       <div class="field-row">
         <div class="field"><label>考试</label><select class="sel" id="examSel"></select></div>
@@ -300,8 +369,11 @@ details.plain summary::-webkit-details-marker{display:none}
   </main>
 
   <nav class="tabbar">
-    <button class="on" data-p="score"><span class="ic">📊</span>学生成绩</button>
-    <button data-p="hw"><span class="ic">📝</span>作业登记</button>
+    <button class="on" data-p="todo"><span class="ic">🗒️</span>待办</button>
+    <button data-p="tt"><span class="ic">📅</span>我的课表</button>
+    <button data-p="cpic"><span class="ic">🏫</span>班级课表</button>
+    <button data-p="score"><span class="ic">📊</span>成绩</button>
+    <button data-p="hw"><span class="ic">📝</span>作业</button>
   </nav>
 </div>
 
@@ -951,6 +1023,200 @@ function openEditStu(){
 /* ================= 初始化 ================= */
 function renderAll(){ renderHeader(); renderScorePage(); renderDaily(); if(hwTab==='ana')renderAna(); if(hwTab==='his')renderHis(); }
 save(); renderAll();
+</script>
+<script>
+/* ================= 新增：待办 / 个人课表 / 班级课表 ================= */
+var QUOTES=['今天的努力，是明天的实力。','教育不是注满一桶水，而是点燃一把火。','心中有光，眼里有孩子。','慢慢来，比较快。','每个孩子都是一朵迟早会开放的花。','认真备好每一课，从容走进每一堂。','把简单的事做好，就是不简单。','允许自己休息，也是一种自律。','三尺讲台，四季耕耘。','用心记录，就是最好的教育研究。'];
+var TD_CATS=['新课备课','事务性工作','作业批改','错题讲评','学困生辅导','培优训练','教研记录','家校沟通'];
+var MACARON=['#e7d6f5','#d5e8cd','#fde3c8','#cfe4f7','#fbd3e0','#f5ebc2','#cff0e8','#ffddd3'];
+var DAY_N=['','周一','周二','周三','周四','周五'];
+function mondayKey(k){ var d=keyToDate(k); var w=(d.getDay()+6)%7; d.setDate(d.getDate()-w); return keyOf(d); }
+function personal(){
+  if(!DB.personal){
+    DB.personal={todos:[],quoteIdx:0,week:{num:1,monday:mondayKey(todayKey())},
+      tt:{times:['08:00','08:45','10:00','10:55','14:00','14:55','15:40','16:25'],
+          grid:{'1-0':{t:'语文',c:DB.cur},'5-0':{t:'数学',c:DB.cur},'5-4':{t:'数学',c:DB.cur}}},
+      pics:[]};
+    save();
+  }
+  return DB.personal;
+}
+var tdCat='';
+function curWeekNum(){
+  var w=personal().week;
+  var diff=Math.round((keyToDate(mondayKey(todayKey()))-keyToDate(w.monday))/6048e5);
+  return Math.max(1,w.num+diff);
+}
+
+/* ---------- 今日待办 ---------- */
+function renderTodo(){
+  var P=personal();
+  $('weekNum').value=curWeekNum();
+  var day=new Date().getDay();
+  $('wkHint').textContent = day===5?'🌈 明日周六 · 周末休息' : (day===6||day===0)?'🎉 周末愉快 · 好好休息' : '💪 距离周末还有 '+(6-day)+' 天';
+  $('quoteTxt').textContent='「'+QUOTES[P.quoteIdx%QUOTES.length]+'」';
+  $('catChips').innerHTML=TD_CATS.map(function(c){ return '<button class="ck'+(c===tdCat?' on':'')+'" data-cat="'+c+'">'+c+'</button>'; }).join('');
+  var tk=todayKey();
+  var list=P.todos.slice().sort(function(a,b){
+    if(a.done!==b.done) return a.done?1:-1;
+    return (a.due||'9999')<(b.due||'9999')?-1:1;
+  });
+  $('tdList').innerHTML = list.length ? list.map(function(t){
+    var od=!t.done&&t.due&&t.due<tk;
+    var meta=(t.cat?t.cat:'')+(t.due?(t.cat?' · ':'')+fmtKey(t.due).slice(5)+(t.time?' '+t.time:''):'');
+    return '<div class="todo-item'+(t.done?' dn':'')+'" data-id="'+t.id+'">'+
+      '<button class="ck2" data-tg>'+(t.done?'✓':'')+'</button>'+
+      '<div class="tt2">'+esc(t.text)+(meta?'<div class="meta2'+(od?' od':'')+'">'+esc(meta)+(od?' · 已逾期 ⏰':'')+'</div>':'')+'</div>'+
+      '<button class="dl" data-del>✕</button></div>';
+  }).join('') : '<div class="empty">暂无待办，给自己安排点任务吧 ☕</div>';
+}
+$('weekNum').addEventListener('change',function(){
+  var v=parseInt(this.value)||1;
+  personal().week={num:v,monday:mondayKey(todayKey())}; save(); renderTodo();
+});
+$('quoteBtn').addEventListener('click',function(){
+  personal().quoteIdx=(personal().quoteIdx+1)%QUOTES.length; save(); renderTodo();
+});
+$('catChips').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-cat]'); if(!b) return;
+  tdCat = tdCat===b.dataset.cat ? '' : b.dataset.cat;
+  renderTodo();
+});
+$('tdAdd').addEventListener('click',function(){
+  var txt=$('tdText').value.trim();
+  if(!txt){ toast('请先输入任务内容'); return; }
+  personal().todos.push({id:Date.now(),text:txt,cat:tdCat,due:$('tdDate').value,time:$('tdTime').value,done:false});
+  $('tdText').value=''; $('tdDate').value=''; $('tdTime').value='';
+  save(); renderTodo(); toast('已添加 ✨');
+});
+$('tdText').addEventListener('keydown',function(e){ if(e.key==='Enter') $('tdAdd').click(); });
+$('tdList').addEventListener('click',function(e){
+  var item=e.target.closest('.todo-item'); if(!item) return;
+  var id=+item.dataset.id, arr=personal().todos;
+  var idx=arr.findIndex(function(t){return t.id===id;}); if(idx<0) return;
+  if(e.target.closest('[data-tg]')){ arr[idx].done=!arr[idx].done; save(); renderTodo(); }
+  if(e.target.closest('[data-del]')){ arr.splice(idx,1); save(); renderTodo(); toast('已删除'); }
+});
+$('tdClear').addEventListener('click',function(){
+  var arr=personal().todos, n=arr.filter(function(t){return t.done;}).length;
+  if(!n){ toast('没有已完成的任务'); return; }
+  if(!confirm('清除 '+n+' 条已完成的任务？')) return;
+  personal().todos=arr.filter(function(t){return !t.done;}); save(); renderTodo();
+});
+
+/* ---------- 个人课表 ---------- */
+function ttColor(name){ var s=0; for(var i=0;i<name.length;i++) s+=name.charCodeAt(i); return MACARON[s%MACARON.length]; }
+function renderTT(){
+  var T=personal().tt;
+  $('ttMeta').textContent=T.times.length+' 节/天';
+  var h='<tr><th></th>'+DAY_N.slice(1).map(function(w){return '<th>'+w+'</th>';}).join('')+'</tr>';
+  T.times.forEach(function(tm,p){
+    h+='<tr><td><div class="pno">'+(p+1)+'</div><input type="time" value="'+tm+'" data-tp="'+p+'"></td>';
+    for(var d=1;d<=5;d++){
+      var cell=T.grid[d+'-'+p];
+      h+= cell ? '<td class="cell" data-cell="'+d+'-'+p+'" style="background:'+ttColor(cell.t)+'"><div class="cn">'+esc(cell.t)+'</div>'+(cell.c?'<div class="c2">'+esc(cell.c)+'</div>':'')+'</td>'
+               : '<td class="cell" data-cell="'+d+'-'+p+'"></td>';
+    }
+    h+='</tr>';
+  });
+  $('ttBox').innerHTML=h;
+}
+$('ttBox').addEventListener('click',function(e){
+  var td=e.target.closest('td.cell'); if(!td) return;
+  var key=td.dataset.cell, cur=personal().tt.grid[key]||{t:'',c:''};
+  var p=key.split('-');
+  openSheet('<h3>📅 '+DAY_N[+p[0]]+' 第 '+(+p[1]+1)+' 节 <span class="x" data-close>✕</span></h3>'+
+    '<div class="hint">课程名称</div>'+
+    '<input id="ttCn" value="'+esc(cur.t)+'" placeholder="如：数学" style="width:100%;padding:11px 13px;border-radius:13px;margin-bottom:10px">'+
+    '<div class="hint">班级 / 地点 / 备注（可留空）</div>'+
+    '<input id="ttCc" value="'+esc(cur.c)+'" placeholder="如：3年级3班" style="width:100%;padding:11px 13px;border-radius:13px">'+
+    '<div class="sheet-btns"><button class="btn warn" id="ttCellClr">清除该节</button><button class="btn prime" id="ttCellSave">保存</button></div>');
+  $('ttCellSave').addEventListener('click',function(){
+    var t=$('ttCn').value.trim();
+    if(!t){ toast('请输入课程名称'); return; }
+    personal().tt.grid[key]={t:t,c:$('ttCc').value.trim()};
+    save(); closeSheet(); renderTT();
+  });
+  $('ttCellClr').addEventListener('click',function(){
+    delete personal().tt.grid[key]; save(); closeSheet(); renderTT();
+  });
+});
+$('ttBox').addEventListener('change',function(e){
+  if(!e.target.matches('input[data-tp]')) return;
+  personal().tt.times[+e.target.dataset.tp]=e.target.value||'08:00'; save();
+});
+$('ttAddP').addEventListener('click',function(){
+  var T=personal().tt, last=T.times[T.times.length-1]||'08:00';
+  var m=(+last.split(':')[0])*60+(+last.split(':')[1])+55; if(m>=1440)m=1380;
+  T.times.push(pad(Math.floor(m/60))+':'+pad(m%60)); save(); renderTT();
+});
+$('ttDelP').addEventListener('click',function(){
+  var T=personal().tt;
+  if(T.times.length<=1){ toast('至少保留一节'); return; }
+  if(!confirm('删除最后一节（第 '+T.times.length+' 节）？该节已填的课程会一并删除。')) return;
+  var p=T.times.length-1;
+  for(var d=1;d<=5;d++) delete T.grid[d+'-'+p];
+  T.times.pop(); save(); renderTT();
+});
+$('ttClear').addEventListener('click',function(){
+  if(!confirm('清空整张课表？（节次时间保留）')) return;
+  personal().tt.grid={}; save(); renderTT(); toast('已清空');
+});
+
+/* ---------- 班级课表（图片） ---------- */
+var picMode=null;
+function renderCpic(){
+  var pics=personal().pics;
+  $('picList').innerHTML = pics.length ? pics.map(function(pc,i){
+    return '<section class="card pic-card"><h3>🖼 '+esc(pc.name)+' <span class="rt">'+
+      '<button class="btn sm gray" data-rep="'+i+'">重新上传</button>'+
+      '<button class="btn sm warn" data-rm="'+i+'">删除</button></span></h3>'+
+      '<img src="'+pc.img+'" data-view="'+i+'" alt=""></section>';
+  }).join('') : '<section class="card"><div class="empty">还没有课表图片，把班级课表拍照传上来，随时打开看 📸</div></section>';
+}
+$('picList').addEventListener('click',function(e){
+  var rep=e.target.closest('[data-rep]'), rm=e.target.closest('[data-rm]'), vw=e.target.closest('img[data-view]');
+  if(rep){ picMode={i:+rep.dataset.rep}; $('picFile').click(); return; }
+  if(rm){
+    if(!confirm('删除这份课表图片？')) return;
+    personal().pics.splice(+rm.dataset.rm,1); save(); renderCpic(); return;
+  }
+  if(vw){
+    var pc=personal().pics[+vw.dataset.view];
+    openSheet('<h3>'+esc(pc.name)+' <span class="x" data-close>✕</span></h3><img src="'+pc.img+'" style="width:100%;border-radius:12px">');
+  }
+});
+$('picAdd').addEventListener('click',function(){
+  var nm=prompt('给这份课表起个名字（如：3年级3班课表）','班级课表');
+  if(nm==null) return;
+  picMode={i:-1,name:(nm.trim()||'班级课表')};
+  $('picFile').click();
+});
+$('picFile').addEventListener('change',function(){
+  var f=this.files&&this.files[0]; this.value='';
+  if(!f) return;
+  var rd=new FileReader();
+  rd.onload=function(){
+    var img=new Image();
+    img.onload=function(){
+      var sc=Math.min(1,1400/Math.max(img.width,img.height));
+      var cv=document.createElement('canvas');
+      cv.width=Math.round(img.width*sc); cv.height=Math.round(img.height*sc);
+      cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);
+      var url=cv.toDataURL('image/jpeg',0.82);
+      if(picMode.i<0) personal().pics.push({name:picMode.name,img:url});
+      else personal().pics[picMode.i].img=url;
+      save(); renderCpic(); toast('课表已保存 📷');
+    };
+    img.src=rd.result;
+  };
+  rd.readAsDataURL(f);
+});
+
+/* ---------- 接入全局刷新 ---------- */
+var _renderAll=renderAll;
+renderAll=function(){ _renderAll(); renderTodo(); renderTT(); renderCpic(); };
+renderTodo(); renderTT(); renderCpic();
 </script>
 </body>
 </html>
